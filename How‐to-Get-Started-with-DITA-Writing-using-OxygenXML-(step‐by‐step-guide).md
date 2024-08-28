@@ -14,13 +14,10 @@ In this tutorial, I am going to show you how to get started with DITA writing us
 
 ## Getting started
 
-# How-to Getting Started with DITA Writing using OxygenXML (step-by-step guide)
-
-## Getting started
-
 The first thing we need to do is create a new project. To do this, click on “**New project**” on the top-left corner of the square-like prompt located at the center of the Oxygen XML app interface, as shown in the image below.
 
-![][image1]
+![unnamed](https://github.com/user-attachments/assets/2275880e-e85d-435d-9b8d-e1c9831917e3)
+
 
 **Note:** This new project file will contain the documentation you will be writing.
 
@@ -30,13 +27,13 @@ Next, a pop-up will ask you to choose a project template. Select “**Default pr
 
 After you have created your project, you’ll see the project context on the left side of the interface, as shown below:
 
-![][image2]
+![unnamed](https://github.com/user-attachments/assets/fa1f6b27-9bfe-4f3e-b038-6ad1e0485289)
 
 The next step is to create a DITA Map. To do this, first navigate to **File** \> **New,** then enter the term “DITA” into the search filter box presented to you in the dialog. Scroll down till you find a file named just “Map,” select it, and give it any name of your choice. I name mine `CHISOM-DOC-1` for simplicity's sake. 
 
-You will then be prompted to select where you want to open your file. Choose “**DITA Maps Manager,**” and you should see your demo map created on the left side of your interface, as shown below:
+You will then be prompted to select where you want to open your file. Choose “**DITA Maps Manager,**” and you should see your demo map created on the top-left side of your interface, as shown below:
 
-![][image3]
+![unnamed](https://github.com/user-attachments/assets/c0927765-085f-4534-9ce7-2fa4ac713394)
 
 The next step is to choose the appropriate topic you want to create inside your documentation.
 
@@ -51,7 +48,8 @@ To choose the appropriate DITA topic type, use the following step:
 
 Once you have completed this process, you should see this:
 
-![][image4]
+![unnamed](https://github.com/user-attachments/assets/614801c8-d8af-415f-811b-a581f8697393)
+
 
 This shows that our topic has been successfully created.
 
@@ -66,9 +64,10 @@ At this point, we have created a map and a topic, but remember, they were create
 
 **Please note** that the Oxygen XML system already knows the file you are trying to reference and automatically prefils the file name.
 
-Now, we have a map that references to a DITA topic. This is how it looks like:
+Now, we have a map that references a DITA topic. This is what it looks like:
 
-![][image5]
+![unnamed](https://github.com/user-attachments/assets/bb57c288-2f5e-4eb6-a616-467cda69fc3b)
+
 
 Now, time to generate our deliverable output.
 
@@ -76,13 +75,14 @@ Now, time to generate our deliverable output.
 
 To get started, hover your cursor on the wrench-like icon just right under DITA Maps Manager, and click on it.
 
-![][image6]
+![unnamed](https://github.com/user-attachments/assets/f12f5335-5bb2-4dbf-865f-8f2481a3d49b)
 
 This opens up the “**Configure Transformation Scenarios(s)**” dialog, where you can select various output formats. In our case, the “**DITA Map PDF \-based on HTML5 & CSS**”. Once you select this, click on “**Apply associated**”. Once you click this, you should have a PDF file automatically downloaded to your computer.
 
 This is a sample of how the downloaded will look like:
 
-![][image7]
+
+![unnamed](https://github.com/user-attachments/assets/5dd5e24c-fa31-409a-a0b9-d7d5dfa981e4)
 
 Congratulations, you are now on your journey to creating amazing content with DITA.
 
