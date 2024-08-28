@@ -1,1 +1,1 @@
-Welcome to the 5-Steps-to-Getting-Started-with-DITA-Writing-using-OxygenXML wiki!
+How-to Getting Started with DITA Writing using OxygenXML (step-by-step guide)--Wiki!
