@@ -1,1 +1,7 @@
-# 
+> Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Chisom Uma's technical writing portfolio. Chisom is not affiliated with Oxygen XML in any way. This is for example purposes only.
+
+_Read Time: **3-5 mins**_
+
+_Author: **Chisom Uma**_
+
+_Target audience: **Junior to mid-level technical writers who want to learn how to get started with writing with DITA and the Oxygen XML Editor**_ 
