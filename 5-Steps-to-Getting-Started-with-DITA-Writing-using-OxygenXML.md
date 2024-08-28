@@ -5,3 +5,6 @@ _Read Time: **3-5 mins**_
 _Author: **Chisom Uma**_
 
 _Target audience: **Junior to mid-level technical writers who want to learn how to get started with writing with DITA and the Oxygen XML Editor**_ 
+
+## Prerequisite
+* Oxygen XML installed. See guide [here](https://github.com/ChisomUma/Getting-Started-with-Oxygen-XML-Author/wiki/How-to-get-started-with-Oxygen-XML-Author:-A-quick-start-guide)
