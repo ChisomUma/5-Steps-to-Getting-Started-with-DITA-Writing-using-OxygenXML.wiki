@@ -1,6 +1,6 @@
 > Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Chisom Uma's technical writing portfolio. Chisom is not affiliated with Oxygen XML in any way. This is for example purposes only.
 
-_Read Time: **3-5 mins**_
+_Read Time: **5-7 mins**_
 
 _Author: **Chisom Uma**_
 
