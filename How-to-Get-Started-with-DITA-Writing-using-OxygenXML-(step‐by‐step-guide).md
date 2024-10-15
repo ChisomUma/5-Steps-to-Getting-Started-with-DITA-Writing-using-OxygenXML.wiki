@@ -46,7 +46,7 @@ To choose the appropriate DITA topic type, use the following step:
 
 1. Navigate to **File** \> **New**   
 2. Navigate to **DITA** \> **Topics**   
-3. Select any topic of your choice (most likely will be task-oriented documentation, so I went with “Task”)  
+3. Select any topic of your choice (most likely will be task-oriented documentation, so, let's go with “Task”)  
 4. Give it a title and click “**Create**”
 
 Once you have completed this process, you should see this:
