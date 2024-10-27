@@ -80,7 +80,7 @@ To get started, hover your cursor on the wrench-like icon just right under DITA 
 
 ![unnamed](https://github.com/user-attachments/assets/f12f5335-5bb2-4dbf-865f-8f2481a3d49b)
 
-This opens up the “**Configure Transformation Scenarios(s)**” dialog, where you can select various output formats. In our case, the “**DITA Map PDF \-based on HTML5 & CSS**”. Once you select this, click on “**Apply associated**”. Once you click this, you should have a PDF file automatically downloaded to your computer.
+This opens up the “**Configure Transformation Scenarios(s)**” dialog, where you can select various output formats. In our case, the “**DITA Map PDF \-based on HTML5 & CSS**”. Once you select this, click on “**Apply associated**”. After this, you should have a PDF file automatically downloaded to your computer.
 
 This is a sample of how the downloaded will look like:
 
