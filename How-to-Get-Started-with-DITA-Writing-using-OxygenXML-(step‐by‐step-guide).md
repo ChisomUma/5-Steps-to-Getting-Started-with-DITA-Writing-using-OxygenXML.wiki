@@ -10,7 +10,7 @@ _Target audience: **Junior to mid-level technical writers who want to learn how 
 * Oxygen XML installed. See guide [here](https://github.com/ChisomUma/Getting-Started-with-Oxygen-XML-Author/wiki/How-to-get-started-with-Oxygen-XML-Author:-A-quick-start-guide)
 
 ## Introduction
-In this tutorial, I am going to show you how to get started with DITA writing using the OxygenXML Editor--in no time.
+In this tutorial, I will show you how to get started with DITA writing using the OxygenXML Editor--in no time.
 
 ## Getting started
 
