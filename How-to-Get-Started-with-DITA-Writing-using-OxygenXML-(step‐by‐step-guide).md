@@ -29,7 +29,7 @@ After you have created your project, you’ll see the project context on the lef
 
 ![unnamed](https://github.com/user-attachments/assets/fa1f6b27-9bfe-4f3e-b038-6ad1e0485289)
 
-The next step is to create a DITA Map. Do this using the following steps
+The next step is to create a DITA Map. Do this using the following steps:
 
 1. Navigate to **File** \> **New** 
 2. Enter the term “DITA” into the search filter box presented to you in the dialog. 
@@ -38,7 +38,7 @@ The next step is to create a DITA Map. Do this using the following steps
 
 ![unnamed](https://github.com/user-attachments/assets/c0927765-085f-4534-9ce7-2fa4ac713394)
 
-The next step is to choose the appropriate topic you want to create inside your documentation.
+The next step is choosing the appropriate topic you want to create inside your documentation.
 
 ## Choose the appropriate DITA topic type
 
@@ -46,7 +46,7 @@ To choose the appropriate DITA topic type, use the following step:
 
 1. Navigate to **File** \> **New**   
 2. Navigate to **DITA** \> **Topics**   
-3. Select any topic of your choice (most likely will be task-oriented documentation, so, let's go with “Task”)  
+3. Select any topic of your choice (most likely will be task-oriented documentation, so let's go with the “Task” option)  
 4. Give it a title and click “**Create**”
 
 Once you have completed this process, you should see this:
