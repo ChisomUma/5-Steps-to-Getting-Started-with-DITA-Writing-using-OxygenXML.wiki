@@ -14,7 +14,7 @@ In this tutorial, I will show you how to get started with DITA writing using the
 
 ## Getting started
 
-The first thing you need to do is create a new project. To do this, click on “**New project**” on the top-left corner of the square-like prompt located at the center of the Oxygen XML app interface, as shown in the image below.
+The first thing you need to do is create a new project. To do this, click on “**New project**” on the top-left corner of the prompt located at the center of the app interface, as shown in the image below.
 
 ![unnamed](https://github.com/user-attachments/assets/2275880e-e85d-435d-9b8d-e1c9831917e3)
 
