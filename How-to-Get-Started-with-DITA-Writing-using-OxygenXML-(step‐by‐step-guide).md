@@ -76,7 +76,7 @@ Now, time to generate our deliverable output.
 
 ## Defining our deliverable output format
 
-To get started, hover your cursor on the wrench-like icon just right under DITA Maps Manager, and click on it.
+To get started, hover your cursor on the wrench-like icon just right under "DITA Maps Manager", and click on it.
 
 ![unnamed](https://github.com/user-attachments/assets/f12f5335-5bb2-4dbf-865f-8f2481a3d49b)
 
