@@ -19,7 +19,7 @@ The first thing you need to do is create a new project. To do this, click on “
 ![unnamed](https://github.com/user-attachments/assets/2275880e-e85d-435d-9b8d-e1c9831917e3)
 
 
-**Note:** This new project file will contain the documentation you will be writing.
+**Note:** This new project file usually contains the documentation you will be writing.
 
 Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on “**Create**,” and now, we are ready to start creating our first DITA Map.
 
