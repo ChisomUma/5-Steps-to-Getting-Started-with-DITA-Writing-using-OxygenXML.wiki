@@ -23,9 +23,11 @@ The first thing you need to do is create a new project. To do this, click on “
 
 Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on “**Create**,” and now, we are ready to start creating our first DITA Map.
 
-## Creating a DITA Map 
+## Creating a DITA Map
 
-After you have created your project, you’ll see the project context on the left side of the interface, as shown below:
+DITA Maps are documents that organize topics and other resources into structured collections of information. 
+
+To create a map, navigate to the project context on the left side of the interface, as shown below:
 
 ![unnamed](https://github.com/user-attachments/assets/fa1f6b27-9bfe-4f3e-b038-6ad1e0485289)
 
