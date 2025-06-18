@@ -21,7 +21,7 @@ The first thing you need to do is create a new project. To do this, click on “
 
 **Note:** This new project file usually contains the documentation you will be writing.
 
-Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on “**Create**,” and now, we are ready to start creating our first DITA Map.
+Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on “Create**, and now, we are ready to start creating our first DITA Map.
 
 ## Creating a DITA Map
 
@@ -36,7 +36,7 @@ Create a DITA map by following these steps:
 1. Navigate to **File** \> **New** 
 2. Enter the term "DITA" into the search filter box presented to you in the dialog. 
 3. Scroll down till you find a file named **Map**, select it, and give it any name of your choice. Let's name it `CHISOM-DOC-1` for this tutorial's sake. 
-4. Select DITA Maps Manager,** and you'll see your demo map created on the top-left side of your interface, as shown below:
+4. Select DITA Maps Manager, and you'll see your demo map created on the top-left side of your interface, as shown below:
 
 ![unnamed](https://github.com/user-attachments/assets/c0927765-085f-4534-9ce7-2fa4ac713394)
 
