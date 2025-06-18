@@ -31,7 +31,7 @@ To create a map, navigate to the project sidebar on the left side of the interfa
 
 ![unnamed](https://github.com/user-attachments/assets/fa1f6b27-9bfe-4f3e-b038-6ad1e0485289)
 
-To organize your content, create a DITA map by following these steps:
+Create a DITA map by following these steps:
 
 1. Navigate to **File** \> **New** 
 2. Enter the term “DITA” into the search filter box presented to you in the dialog. 
