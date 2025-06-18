@@ -34,7 +34,7 @@ To create a map, navigate to the project sidebar on the left side of the interfa
 Create a DITA map by following these steps:
 
 1. Navigate to **File** \> **New** 
-2. Enter the term DITA into the search filter box presented to you in the dialog. 
+2. Enter the term "DITA" into the search filter box presented to you in the dialog. 
 3. Scroll down till you find a file named just “Map,” select it, and give it any name of your choice. Let's name it `CHISOM-DOC-1` for this tutorial's sake. 
 4. Choose “**DITA Maps Manager,**” and you'll see your demo map created on the top-left side of your interface, as shown below:
 
