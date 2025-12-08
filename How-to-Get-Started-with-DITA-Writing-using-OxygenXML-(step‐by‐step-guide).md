@@ -44,7 +44,7 @@ The next step is choosing the appropriate topic you want to create inside your d
 
 ## Step 2: Choose the appropriate DITA topic type
 
-To choose the appropriate DITA topic type, use the following step:
+To choose the appropriate DITA topic type, follow the steps below:
 
 1. Navigate to **File** \> **New**   
 2. Navigate to **DITA** \> **Topics**   
