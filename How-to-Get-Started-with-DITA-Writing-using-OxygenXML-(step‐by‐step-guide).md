@@ -23,7 +23,7 @@ The first thing you need to do is create a new project. To do this, click on **N
 
 Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on **Create**, and now, we are ready to start creating our first DITA Map.
 
-## Creating a DITA Map
+## Step 1: Create a DITA Map
 
 DITA Maps are documents that organize topics and other resources into structured collections of information. 
 
@@ -42,7 +42,7 @@ Create a DITA map by following these steps:
 
 The next step is choosing the appropriate topic you want to create inside your documentation.
 
-## Choose the appropriate DITA topic type
+## Step 2: Choose the appropriate DITA topic type
 
 To choose the appropriate DITA topic type, use the following step:
 
@@ -58,7 +58,7 @@ Once you have completed this process, you should see this:
 
 This shows that our topic has been successfully created.
 
-## Referencing the topic from the DITA map
+## Step 3: Reference the topic from the DITA map
 
 At this point, we have created a map and a topic, but remember, they were created separately and haven’t been referenced to each other. To do this, use the following steps:
 
@@ -76,7 +76,7 @@ Now, we have a map that references a DITA topic. This is what it looks like:
 
 Now, time to generate our deliverable output.
 
-## Defining our deliverable output format
+## Step 4: Define deliverable output format
 
 To get started, hover your cursor on the wrench-like icon just right under "DITA Maps Manager", and click on it.
 
@@ -84,7 +84,7 @@ To get started, hover your cursor on the wrench-like icon just right under "DITA
 
 This opens up the “**Configure Transformation Scenarios(s)**” dialog, where you can select various output formats. In our case, the “**DITA Map PDF \-based on HTML5 & CSS**”. Once you select this, click on “**Apply associated**”. After this, you should have a PDF file automatically downloaded to your computer.
 
-This is a sample of how the downloaded will look like:
+This is a sample of how the downloaded file will look like:
 
 
 ![unnamed](https://github.com/user-attachments/assets/5dd5e24c-fa31-409a-a0b9-d7d5dfa981e4)
