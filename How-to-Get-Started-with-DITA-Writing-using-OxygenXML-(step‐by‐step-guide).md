@@ -27,9 +27,7 @@ Next, a pop-up will ask you to choose a project template. Select “**Default pr
 
 DITA Maps are documents that organize topics and other resources into structured collections of information. 
 
-To create a map, navigate to the project sidebar on the left side of the interface, as shown below:
-
-![unnamed](https://github.com/user-attachments/assets/fa1f6b27-9bfe-4f3e-b038-6ad1e0485289)
+To create a map, navigate to the project navigation menu on the left side of the interface.
 
 Create a DITA map by following these steps:
 
