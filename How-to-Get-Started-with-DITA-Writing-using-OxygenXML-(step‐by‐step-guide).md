@@ -21,7 +21,7 @@ The first thing you need to do is create a new project. To do this, click on **N
 
 **Note:** This new project file usually contains the documentation you will be writing.
 
-Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on **Create**, and now, we are ready to start creating our first DITA Map.
+Next, a pop-up will ask you to choose a project template. Select “**Default project**” and enter your desired project filename. Click on **Create**, and now, you are ready to start creating our first DITA Map.
 
 ## Step 1: Create a DITA Map
 
